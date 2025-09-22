@@ -1,0 +1,1 @@
+Just completed the Chunin LLM sandbox — tiny, focused LLM call to my Foundry deployment. Next: vector indexing & RAG. #GenAI #AzureFoundry\n
